@@ -94,7 +94,7 @@ main{flex:0 1 auto;overflow:hidden auto;padding:2px 18px 9px}
 .wh{margin:0 0 14px;font-size:16px;color:var(--soft)}.wh summary{display:inline-block;padding:4px 0;cursor:pointer;color:var(--green);font-weight:600;text-decoration:underline;text-decoration-color:#A9DCC6;text-underline-offset:5px;list-style:none}.wh summary::-webkit-details-marker{display:none}.wh p{margin:4px 0 0;padding:9px 14px;border-radius:12px;background:#EFF6FA}
 .src{padding:14px 0 0;font-size:13.5px;line-height:1.75;color:#56657A}
 /* the line she is saying lights up */
-.c2,.c3,.c4,.c5,.c6,.c7,.c8,.w1,.w2{border-radius:8px;transition:background .3s,box-shadow .3s}.c2.hot,.c3.hot,.c4.hot,.c5.hot,.c6.hot,.c7.hot,.c8.hot,.w1.hot,.w2.hot{background:#FFF1C4;box-shadow:0 0 0 5px #FFF1C4}
+.c2,.c3,.c4,.c5,.c6,.c7,.c8,.c9,.w1,.w2{border-radius:8px;transition:background .3s,box-shadow .3s}.c2.hot,.c3.hot,.c4.hot,.c5.hot,.c6.hot,.c7.hot,.c8.hot,.c9.hot,.w1.hot,.w2.hot{background:#FFF1C4;box-shadow:0 0 0 5px #FFF1C4}
 .li li,.ck button,.no,.we,.facts div{transition:background .3s,box-shadow .3s,border-color .3s}
 .li li.hot{background:#DDF2EA;box-shadow:0 0 0 7px #DDF2EA;border-radius:8px}.ck .hot{border-color:var(--leaf);box-shadow:0 0 0 4px #D5F0DF}.no.hot{box-shadow:0 0 0 3px #EDA84C}.we.hot{box-shadow:0 0 0 3px #7CCBA6}.li li.key.hot{background:#FFC82E;box-shadow:0 0 0 6px rgba(255,200,46,.40);border-radius:14px}.facts .hot{border-color:var(--leaf)}
 
@@ -244,7 +244,7 @@ main{flex:1 1 0;min-height:0;margin:0 -9px;padding:0 9px;overflow:hidden}
   <p class="sub">الأول <b>كلمة المرور</b>، وبعدها خمس خطوات: من تقديم التقرير للهيئة لحد إعدام شهادات الكربون. والسادسة: <b>عرض تقرير 2026</b>.</p>
   <div class="more" id="more0"><div class="mh"><b></b><button type="button" data-shut aria-label="إغلاق"><svg width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 11L37 37M37 11L11 37"/></svg></button></div><p class="ms"></p>
   <dl class="facts">
-    <div><dt>31 ديسمبر 2026</dt><dd>آخر يوم لتقديم تقرير 2025<br><span class="left" id="left" hidden></span></dd></div>
+    <div><dt>31 ديسمبر 2026</dt><dd>أول يوم لتقديم تقرير 2025<br><span class="left" id="left" hidden></span></dd></div>
     <div><dt><bdi>20%</bdi></dt><dd>من انبعاثاتكم مطلوب تعويضها</dd></div>
     <div><dt>90 يوم</dt><dd>من يوم التقديم، للشراء والإعدام</dd></div>
     <div><dt><bdi>5 MB</bdi></dt><dd>أقصى حجم للملفات المرفوعة</dd></div>
@@ -303,7 +303,7 @@ main{flex:1 1 0;min-height:0;margin:0 -9px;padding:0 9px;overflow:hidden}
     <div class="fl">
       <label for="s1"><bdi>Scope 1</bdi> بالطن<input id="s1" dir="ltr" inputmode="decimal" autocomplete="off" value="4.2"></label>
       <label for="s2"><bdi>Scope 2</bdi> بالطن<input id="s2" dir="ltr" inputmode="decimal" autocomplete="off" value="6.3"></label>
-      <label for="day">يوم التقديم<input id="day" type="date"></label>
+      <label for="day">يوم التقديم<input id="day" type="date" min="2026-12-31"></label>
     </div>
     <p class="res" id="res" aria-live="polite"></p>
     <p class="cav">الأرقام الرسمية هي اللي في إيصال الهيئة.</p>
@@ -341,7 +341,7 @@ main{flex:1 1 0;min-height:0;margin:0 -9px;padding:0 9px;overflow:hidden}
 <section class="s" data-s="8" hidden>
   <p class="ov">قبل أي خطوة</p>
   <h1 tabindex="-1">لكل الشركات: <span>اطلبوا كلمة المرور</span></h1>
-  <p class="sub"><span class="c2">لازم توصلكم <b>قبل 31 ديسمبر</b>.</span> <span class="c3">وآخر يوم للتقديم: <b>31 ديسمبر 2026</b>.</span></p>
+  <p class="sub"><span class="c2">لازم توصلكم <b>قبل 31 ديسمبر</b>.</span> <span class="c3">وأول يوم للتقديم: <b>31 ديسمبر 2026</b>.</span> <span class="c9">قدِّموا أول ما النموذج يفتح.</span></p>
   <div class="more" id="more8"><div class="mh"><b></b><button type="button" data-shut aria-label="إغلاق"><svg width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 11L37 37M37 11L11 37"/></svg></button></div><p class="ms"></p>
   <ol class="li">
     <li><i>1</i><p>ابعتوا إيميل من <b>الإيميل الرسمي للشركة</b> إلى <b><bdi>RCSF@fra.gov.eg</bdi></b></p></li>
@@ -450,7 +450,7 @@ const MONTH = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو
 const two = n => String(n).padStart(2, '0'), iso = d => d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate());
 const words = d => d.getDate() + ' ' + MONTH[d.getMonth()] + ' ' + d.getFullYear();
 // what the reader has done so far; mine = they put in numbers of their own
-let state = { step: 0, s1: '4.2', s2: '6.3', day: iso(new Date()), ticks: [false, false, false, false], mine: false, sound: true, music: true, quiet: false };
+let state = { step: 0, s1: '4.2', s2: '6.3', day: iso(new Date(Math.max(new Date(), new Date(2026, 11, 31)))), ticks: [false, false, false, false], mine: false, sound: true, music: true, quiet: false };
 const KEY = 'iesg-after-verification';
 // the sound is on every time the guide is opened. Switched off, it stays off for as long as this page is open
 const save = () => { const { sound, music, quiet, ...rest } = state; try { localStorage.setItem(KEY, JSON.stringify(rest)); sessionStorage.setItem(KEY, JSON.stringify({ sound, music, quiet })) } catch (e) {} };
@@ -560,10 +560,10 @@ document.addEventListener('keydown', e => { if ($('hi') || e.target.closest('inp
 
 // her voice: one file per screen, cut from the boat film. It plays, stops, and waits for the next button.
 // SEG = the seconds of the film that belong to a screen. CUES = [second of the film, which lines light up until the next mark]
-const SEG = {"0":[0.5,6.98],"8":[7.42,26.64],"7":[29.3,49.53],"1":[49.93,56.4],"2":[56.8,70.78],"3":[71.17,83.28],"4":[83.67,102.2],"5":[95.55,103.83],"6":[104.22,110.02],"9":[111.28,136.08]},
-  CUES = {"0":[],"8":[[12.49,".li li:nth-child(1)"],[16.27,".li li:nth-child(2)"],[18.61,".li li:nth-child(3),.c2"],[23.7,".c3"],[26.04,""]],"7":[[31.05,".c7"],[33.45,".li li:nth-child(1)"],[35.1,".li li:nth-child(2)"],[39.33,".we"],[43.15,".we,.w1"],[44.18,".we,.w2"],[45.56,".c8"],[48.59,""]],"1":[[52.88,"#ck button:nth-child(1)"],[55.45,""]],"2":[[60.17,".li li:nth-child(1)"],[61.88,".li li:nth-child(3)"],[65.7,".li li:nth-child(4)"],[67.35,".no"],[70.31,""]],"3":[[73.94,".li li:nth-child(1)"],[75.97,".li li:nth-child(2)"],[79.95,".li li:nth-child(3)"],[82.97,""]],"4":[[86.87,".c4"],[88.23,".li li:nth-child(1)"],[93.86,".c5"],[97.37,""]],"5":[[98.46,".li li:nth-child(1)"],[100.67,".li li:nth-child(3)"],[102.4,""]],"6":[[105.92,".c6"],[107.94,""],[109.31,""]],"9":[[119.3,".li li:nth-child(1)"],[122.32,".li li:nth-child(2)"],[126.47,".li li:nth-child(3)"],[130.62,""]]};
+const SEG = {"0":[0.5,6.98],"8":[7.42,31.41],"7":[29.3,49.53],"1":[49.93,56.4],"2":[56.8,70.78],"3":[71.17,83.28],"4":[83.67,102.2],"5":[95.55,103.83],"6":[104.22,110.02],"9":[111.28,136.08]},
+  CUES = {"0":[],"8":[[12.49,".li li:nth-child(1)"],[16.27,".li li:nth-child(2)"],[18.61,".li li:nth-child(3),.c2"],[23.7,".c3"],[28.87,".c9"],[30.89,""]],"7":[[31.05,".c7"],[33.45,".li li:nth-child(1)"],[35.1,".li li:nth-child(2)"],[39.33,".we"],[43.15,".we,.w1"],[44.18,".we,.w2"],[45.56,".c8"],[48.59,""]],"1":[[52.88,"#ck button:nth-child(1)"],[55.45,""]],"2":[[60.17,".li li:nth-child(1)"],[61.88,".li li:nth-child(3)"],[65.7,".li li:nth-child(4)"],[67.35,".no"],[70.31,""]],"3":[[73.94,".li li:nth-child(1)"],[75.97,".li li:nth-child(2)"],[79.95,".li li:nth-child(3)"],[82.97,""]],"4":[[86.87,".c4"],[88.23,".li li:nth-child(1)"],[93.86,".c5"],[97.37,""]],"5":[[98.46,".li li:nth-child(1)"],[100.67,".li li:nth-child(3)"],[102.4,""]],"6":[[105.92,".c6"],[107.94,""],[109.31,""]],"9":[[119.3,".li li:nth-child(1)"],[122.32,".li li:nth-child(2)"],[126.47,".li li:nth-child(3)"],[130.62,""]]};
 const FILE = n => 'voice-' + n + '.mp3', TUNE = 'music.mp3', IMG = n => n + '.webp'; let loaded = -1;
-const HOLDS = {"7": [45.2, 6.35]}, TAPS = {"0":[[8.15,"#wa"],[9.31,"#call"]],"8":[[21.59,"#mail8"],[22.91,"#mail8"]],"7":[[18.71,"#mail"],[20.03,"#mail"]],"2":[[16.41,".act[data-s=\"2\"] .btn"],[17.25,".act[data-s=\"2\"] .btn"]],"4":[[16.17,"#wa"],[17.07,".act[data-s=\"4\"] .btn"]],"5":[[9.75,".act[data-s=\"5\"] .btn"],[10.59,".act[data-s=\"5\"] .btn"]],"9":[[9.12,".act[data-s=\"9\"] .btn"],[21.85,"#wa"],[22.92,"#call"]]};   // [second of the film, how long it waits]; [second of her voice, the button]
+const HOLDS = {"7": [45.2, 6.35]}, TAPS = {"0":[[8.15,"#wa"],[9.31,"#call"]],"8":[[26.34,"#mail8"],[27.66,"#mail8"]],"7":[[18.71,"#mail"],[20.03,"#mail"]],"2":[[16.41,".act[data-s=\"2\"] .btn"],[17.25,".act[data-s=\"2\"] .btn"]],"4":[[16.17,"#wa"],[17.07,".act[data-s=\"4\"] .btn"]],"5":[[9.75,".act[data-s=\"5\"] .btn"],[10.59,".act[data-s=\"5\"] .btn"]],"9":[[9.12,".act[data-s=\"9\"] .btn"],[21.85,"#wa"],[22.92,"#call"]]};   // [second of the film, how long it waits]; [second of her voice, the button]
 const sec = (n, u) => { const f = SEG[n][0] + u, h = HOLDS[n]; return !h || f <= h[0] ? f : Math.max(h[0], f - h[1]) };
 let tapped = null; const tap = t => { const x = (TAPS[state.step] || []).filter(x => x[0] <= t).pop() || null; if (x === tapped) return; tapped = x; all('.tap').forEach(e => e.classList.remove('tap')); void app.offsetWidth; if (x) document.querySelector(x[1])?.classList.add('tap') };
 const au = new Audio(); au.preload = 'none'; let hot = '', tick = 0;
@@ -734,13 +734,13 @@ $('cue').addEventListener('click', () => { const b = actOf(state.step)?.querySel
 function start(d) {
   let old = null, off = null; try { old = JSON.parse(localStorage.getItem(KEY)); off = JSON.parse(sessionStorage.getItem(KEY)) } catch (e) {}
   if (off) for (const k of ['sound', 'music', 'quiet']) if (typeof off[k] === 'boolean') state[k] = off[k];
-  if (old && Array.isArray(old.ticks)) { state.ticks = [0, 1, 2, 3].map(i => !!old.ticks[i]); if (old.mine) Object.assign(state, { s1: String(old.s1), s2: String(old.s2), day: String(old.day), mine: true }) }
+  if (old && Array.isArray(old.ticks)) { state.ticks = [0, 1, 2, 3].map(i => !!old.ticks[i]); if (old.mine) Object.assign(state, { s1: String(old.s1), s2: String(old.s2), day: String(old.day), mine: true }); if (state.day < '2026-12-31') state.day = '2026-12-31' }
   if (d && d.state) Object.assign(state, d.state);
   // opened again in the same window: the same screen. Opened from a link: the beginning, or the chapter of the two short addresses, /password and /holding
   const was = history.state && history.state.step, ask = IDS.indexOf(location.hash.slice(1)); state.step = Number.isInteger(was) ? was : pre(ask) ? ask : 0; keep();
   $('s1').value = state.s1; $('s2').value = state.s2; $('day').value = state.day;
   const now = new Date(), n = Math.round((new Date(2026, 11, 31) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
-  if (n >= 0) { $('left').hidden = false; $('left').textContent = n === 0 ? 'النهارده آخر يوم' : 'باقي ' + plural(n, 'يوم واحد', 'يومين', 'أيام', 'يوم') }
+  if (n >= 0) { $('left').hidden = false; $('left').textContent = n === 0 ? 'التقديم بدأ النهارده' : 'باقي ' + plural(n, 'يوم واحد', 'يومين', 'أيام', 'يوم') }
   numbers(); ticks(); go(state.step); voice('say'); hello();
 }
 start();
